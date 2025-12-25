@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+
+# OS
+.DS_Store
+
+# Data (do not upload raw student data)
+data/raw/
+data/processed/*.csv
+
+# Models (optional – upload only if small)
+models/*.pkl
+
+# Outputs
+outputs/
